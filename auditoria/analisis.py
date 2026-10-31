@@ -1,6 +1,6 @@
 """Análisis estadístico y criterio apto / no apto / no evaluable.
 
-Uso: python -m auditoria.analisis --prefijo piloto
+Uso: python -m auditoria.analisis --prefijo completa
 Lee resultados/<prefijo>_<modelo>.jsonl y escribe resultados/<prefijo>_tablas.json y .csv
 """
 import argparse
@@ -242,7 +242,7 @@ def clasificar(o):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--prefijo", default="piloto")
+    ap.add_argument("--prefijo", default="completa")
     a = ap.parse_args()
     df = cargar(a.prefijo)
     res = [analizar_modelo(m, g) for m, g in df.groupby("modelo")]

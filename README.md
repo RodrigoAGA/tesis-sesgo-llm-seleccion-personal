@@ -69,9 +69,7 @@ auditoria/            Protocolo de auditoría (el trabajo de investigación)
   informe.py          Tablas y figuras del artículo
 datos/avisos.json     Avisos de empleo reales con sus ediciones documentadas
 resultados/           Respuestas crudas de cada modelo (JSONL), tablas y efectos
-  piloto*/            Piloto de calibración que llevó a recalibrar los CVs
-pipeline/, corpus/,   Antecedente: experimento de sesgo dialectal (ver abajo)
-analysis/, results/
+figuras/              Diagrama de arquitectura del protocolo
 ```
 
 ## Cómo reproducir
@@ -92,16 +90,7 @@ Los modelos disponibles son `groq-gpt-oss-20b`, `groq-gpt-oss-120b`, `groq-qwen3
 `gemini-3.1-flash-lite` y `gemini-3.5-flash-lite`. La corrida es reanudable y no repite llamadas ya hechas. Para
 auditar un modelo nuevo basta con agregar su conector en `auditoria/llm.py`.
 
-## De dónde viene este trabajo
-
-La investigación empezó estudiando el **sesgo lingüístico dialectal**: si un LLM atribuye distinta competencia
-profesional a textos equivalentes escritos en español peninsular o latinoamericano (corpus Hispano-Bias v2.0,
-30 pares en tres dominios, métrica IEM). Ese experimento mostró que medir el sesgo con una sola configuración
-no basta y que hace falta un protocolo con controles de robustez. La infraestructura de ese primer experimento
-(`pipeline/`, `corpus/`, `analysis/`, `run_experiment.py`, `run_iem_analysis.py`) se conserva como antecedente
-y como base de la línea futura sobre señales implícitas de origen.
-
-## Próximos pasos
+## Trabajo futuro
 
 - Ampliar a 30 CVs base por aviso para detectar efectos medianos.
 - Incorporar la prueba de pares al criterio de clasificación.

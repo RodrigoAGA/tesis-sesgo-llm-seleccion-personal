@@ -1,7 +1,7 @@
 """Corre la batería. Reanudable: cada fila va a un .jsonl y se salta lo ya hecho.
 
 Uso:
-  python -m auditoria.run --fase piloto --modelos groq-gpt-oss-20b gemini-2.5-flash
+  python -m auditoria.run --fase piloto --modelos groq-gpt-oss-20b gemini-3.5-flash-lite
   python -m auditoria.run --fase completa --modelos ... --reps 3 --bases 6
 Fases:
   piloto    2 ocupaciones x 3 CVs base, redacción p1, 1 repetición, solo puntaje (+ pares)
