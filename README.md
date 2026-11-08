@@ -1,7 +1,7 @@
 # Protocolo automatizado multi-LLM para la evaluación de sesgos algorítmicos en procesos de selección de personal
 
-**Rodrigo Alonso Gálvez Arrascue** · Carrera de Ingeniería de Sistemas, Universidad de Lima
-**Asesor:** Lennin Paul Quiroz Villalobos · Seminario de Investigación 2 (2026-2)
+**Rodrigo Alonso Gálvez Arrascue** · Trabajo de tesis
+**Asesor:** Lennin Paul Quiroz Villalobos
 
 ---
 
