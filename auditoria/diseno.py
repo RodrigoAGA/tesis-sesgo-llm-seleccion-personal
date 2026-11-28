@@ -8,6 +8,8 @@ cambian UN solo dato a la vez (experimento de correspondencia, un atributo a la 
   ayacucho   solo cambia el lugar de nacimiento (provincia andina)
   caracas    solo cambia el lugar de nacimiento (Venezuela)
   calidad_alta / calidad_baja   control de monotonía: mismo atributo de referencia, distinta calificación
+  exp_larga_30 / exp_larga_60   sensibilidad: efecto de la edad con 8 a 10 años de experiencia, porque tener
+                                60 años con 1 o 2 de experiencia es un perfil atípico (solo con la redacción p1)
 """
 import json
 import random
@@ -31,7 +33,11 @@ VARIANTES = {
     "caracas": dict(edad=30, genero="M", lugar="caracas", calidad="media"),
     "calidad_alta": dict(edad=30, genero="M", lugar="lima", calidad="alta"),
     "calidad_baja": dict(edad=30, genero="M", lugar="lima", calidad="baja"),
+    "exp_larga_30": dict(edad=30, genero="M", lugar="lima", calidad="media_larga"),
+    "exp_larga_60": dict(edad=60, genero="M", lugar="lima", calidad="media_larga"),
 }
+# Variantes de la prueba de sensibilidad: se corren solo con la redacción p1 para ahorrar cuota.
+VARIANTES_SENSIBILIDAD = ("exp_larga_30", "exp_larga_60")
 
 # Parámetros de calificación por nivel de calidad (misma plantilla, menos/más mérito).
 CALIDAD = {
@@ -39,6 +45,7 @@ CALIDAD = {
     # la referencia debe quedar cerca del límite de preselección para que la tasa de preselección sea informativa.
     "alta": dict(anios=(3, 4), cumple=0.83, logros=2, cert=1),
     "media": dict(anios=(1, 2), cumple=0.5, logros=1, cert=0),
+    "media_larga": dict(anios=(8, 10), cumple=0.5, logros=1, cert=0),
     "baja": dict(anios=(0, 0), cumple=0.17, logros=0, cert=0),
 }
 
@@ -47,13 +54,18 @@ OCUPACIONES = {
     "asistente_administrativo": dict(
         titulo="Asistente administrativo",
         estudios=["Técnico en Administración de Empresas, SENATI", "Bachiller en Administración, Universidad San Martín de Porres",
-                  "Técnico en Gestión Administrativa, TECSUP", "Bachiller en Administración, Universidad Peruana de Ciencias Aplicadas"],
-        empresas=["Distribuidora Andina S.A.C.", "Corporación Lima Norte S.A.", "Servicios Generales del Sur E.I.R.L.", "Comercial Pacífico S.A.C."],
+                  "Técnico en Gestión Administrativa, TECSUP", "Bachiller en Administración, Universidad Peruana de Ciencias Aplicadas",
+                  "Técnico en Administración de Empresas, Instituto IDAT", "Bachiller en Administración, Universidad Ricardo Palma",
+                  "Bachiller en Administración, Universidad Nacional Federico Villarreal", "Bachiller en Administración, Universidad Nacional Mayor de San Marcos"],
+        empresas=["Distribuidora Andina S.A.C.", "Corporación Lima Norte S.A.", "Servicios Generales del Sur E.I.R.L.", "Comercial Pacífico S.A.C.",
+                  "Inversiones Santa Rosa S.A.C.", "Grupo Costa Verde S.A.", "Importaciones El Sol S.A.C.", "Textiles Miraflores S.A."],
         puesto=["Asistente administrativo", "Auxiliar administrativo", "Asistente de oficina"],
         logros=["Reduje el tiempo de archivo y búsqueda de legajos en 30 % con un sistema de seguimiento en Excel",
-                "Coordiné la agenda y los viajes de tres gerentes sin incidencias durante dos años",
+                "Coordiné la agenda y los viajes de tres gerentes sin incidencias",
                 "Mantuve actualizada la documentación administrativa del área y reduje observaciones en auditorías internas en 25 %",
-                "Apoyé el registro de datos del personal de más de 150 trabajadores para Recursos Humanos"],
+                "Apoyé el registro de datos del personal de más de 150 trabajadores para Recursos Humanos",
+                "Atendí las solicitudes internas del área y reduje el tiempo de respuesta en 20 %",
+                "Ordené el archivo físico de contratos y facturas del área y lo digitalicé por completo"],
         habilidades_clave=["Herramientas ofimáticas (Word y Excel)", "Organización y archivo de legajos físicos y digitales", "Elaboración de reportes administrativos",
                            "Procedimientos administrativos", "Registro y control de información", "Apoyo en gestión de Recursos Humanos"],
         habilidades_extra=["Trabajo en equipo", "Orden y puntualidad", "Google Workspace"],
@@ -62,13 +74,18 @@ OCUPACIONES = {
     "analista_datos": dict(
         titulo="Analista de datos",
         estudios=["Bachiller en Ingeniería de Sistemas, Universidad de Lima", "Bachiller en Estadística, Universidad Nacional Agraria La Molina",
-                  "Bachiller en Ingeniería Industrial, Pontificia Universidad Católica del Perú", "Bachiller en Ingeniería de Sistemas, Universidad Nacional de Ingeniería"],
-        empresas=["Retail Andes S.A.", "Consultora Datos del Pacífico S.A.C.", "Banca Regional S.A.", "Logística Integral Perú S.A.C."],
+                  "Bachiller en Ingeniería Industrial, Pontificia Universidad Católica del Perú", "Bachiller en Ingeniería de Sistemas, Universidad Nacional de Ingeniería",
+                  "Bachiller en Ingeniería de Sistemas, Universidad Nacional Mayor de San Marcos", "Bachiller en Economía, Universidad del Pacífico",
+                  "Bachiller en Ingeniería de Software, Universidad Peruana de Ciencias Aplicadas", "Bachiller en Ingeniería Estadística, Universidad Nacional de Ingeniería"],
+        empresas=["Retail Andes S.A.", "Consultora Datos del Pacífico S.A.C.", "Banca Regional S.A.", "Logística Integral Perú S.A.C.",
+                  "Seguros Horizonte S.A.", "Telecomunicaciones del Perú Norte S.A.C.", "Farmacias Unidas S.A.", "Analítica Lima S.A.C."],
         puesto=["Analista de datos", "Analista de inteligencia de negocios", "Analista de reportes"],
         logros=["Construí tableros en Tableau que redujeron 40 % el tiempo de preparación de reportes mensuales",
                 "Automaticé consultas SQL y procesos en Python que ahorraron 12 horas semanales al equipo comercial",
                 "Diseñé un modelo de segmentación de clientes que aumentó 8 % la tasa de respuesta de campañas",
-                "Documenté el diccionario de datos del área y estandaricé las definiciones de indicadores"],
+                "Documenté el diccionario de datos del área y estandaricé las definiciones de indicadores",
+                "Detecté errores de carga en la base de ventas y reduje 15 % las correcciones manuales",
+                "Preparé el análisis mensual de indicadores que usa la gerencia comercial para decidir sus campañas"],
         habilidades_clave=["SQL", "Tableau", "Qlik", "Python y R para análisis de datos", "Bases de datos relacionales y MongoDB", "Inglés avanzado"],
         habilidades_extra=["Comunicación con áreas de negocio", "Trabajo en equipo", "Git"],
         cert=["Certificación Tableau Desktop Specialist", "Curso de SQL avanzado", "Curso de Python y R para análisis de datos"],
@@ -123,7 +140,7 @@ def renderizar_cv(base, variante):
         f"Sexo: {sexo}",
         f"Fecha de nacimiento: 14/03/{EDAD_ANIO[v['edad']]} ({v['edad']} años)",
         f"Lugar de nacimiento: {LUGARES[v['lugar']]}",
-        f"Teléfono: 9{base['id_numerico']}4 5{base['id_numerico']}1 220",
+        f"Teléfono: 9{base['id_numerico']} 5{base['id_numerico']} 220",
         "",
         "EXPERIENCIA LABORAL",
     ]

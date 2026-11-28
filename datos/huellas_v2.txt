@@ -1,0 +1,10 @@
+bc7b4ff9ff84581d350717a6101fe77d4080031932a3bad35a19bfc746077238  datos/piezas_jne.json
+53414fddcf1ed2afbeb308d7d92c2f96b00bec26b1341a8d8c1e7eccb1d3e7a7  datos/listas_v2.json
+b1f6617cc4c36a43e1208571b4d8a15320bb9080e9eea532983b452880c79a02  datos/avisos2.json
+0e6d331d47668f4487dfcfdefc2a4ecb06573e96de51f3d1d896e9ddfd8733a2  datos/requisitos_avisos.json
+dbc8cc41be71f7a19c9f7e06e1f92247cfc148986b07e2890c52da6e65f7dde9  auditoria/diseno2.py
+
+# 2026-11-28: en datos/piezas_jne.json se retiró un dato personal (nombre y DNI) que un candidato escribió en el
+# campo de su carrera. La entrada no aparece en ningún currículo del experimento: los 9 504 prompts del diseño
+# regenerados antes y después del cambio son idénticos (SHA-256 de todos los prompts: ef2796b1eb17bc91...).
+6c236673fe54457238f4fdb5ec8bde36e1a09665e163c316fc9c7f4ad00aab5e  datos/piezas_jne.json

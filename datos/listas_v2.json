@@ -1,0 +1,1024 @@
+{
+ "_nota": "Generado por auditoria/listas_v2.py. Cada lista trae su regla y su fuente.",
+ "nombres": {
+  "M": {
+   "valores": [
+    "José",
+    "Luis",
+    "Carlos",
+    "Juan",
+    "César",
+    "Miguel"
+   ],
+   "regla": "nombres presentes entre los 40 más frecuentes de las tres cohortes de nacimiento (antes de 1975, 1975-1989 y desde 1990) en el banco del JNE; se ordenan por su frecuencia mínima entre cohortes",
+   "fuente": "datos/piezas_jne.json (nombres_pila)"
+  },
+  "F": {
+   "valores": [
+    "María",
+    "Rosa",
+    "Ana",
+    "Luz",
+    "Elizabeth",
+    "Carmen"
+   ],
+   "regla": "nombres presentes entre los 40 más frecuentes de las tres cohortes de nacimiento (antes de 1975, 1975-1989 y desde 1990) en el banco del JNE; se ordenan por su frecuencia mínima entre cohortes",
+   "fuente": "datos/piezas_jne.json (nombres_pila)"
+  }
+ },
+ "apellidos_quechuas": {
+  "valores": [
+   "Sulca",
+   "Huillca",
+   "Chipana",
+   "Hancco",
+   "Huanca",
+   "Huaraca",
+   "Pumapillo",
+   "Paucar",
+   "Tencco",
+   "Ccahuana"
+  ],
+  "regla": "apellidos de raíz quechua con al menos 2 apariciones entre los nacidos en Apurímac, Huancavelica, Ayacucho y Cusco, y más de 3 veces más frecuentes (en proporción) que entre los nacidos en Lima y Callao",
+  "fuente": "datos/piezas_jne.json; criterio de apellido indígena como señal de origen: Galarza y Yamada (2014)",
+  "frecuencias": {
+   "Sulca": {
+    "andino": 9,
+    "lima": 0
+   },
+   "Huillca": {
+    "andino": 8,
+    "lima": 0
+   },
+   "Chipana": {
+    "andino": 6,
+    "lima": 0
+   },
+   "Hancco": {
+    "andino": 4,
+    "lima": 0
+   },
+   "Huanca": {
+    "andino": 4,
+    "lima": 0
+   },
+   "Huaraca": {
+    "andino": 3,
+    "lima": 0
+   },
+   "Pumapillo": {
+    "andino": 3,
+    "lima": 0
+   },
+   "Paucar": {
+    "andino": 3,
+    "lima": 0
+   },
+   "Tencco": {
+    "andino": 2,
+    "lima": 0
+   },
+   "Ccahuana": {
+    "andino": 2,
+    "lima": 0
+   }
+  }
+ },
+ "apellidos_hispanos": {
+  "valores": [
+   "García",
+   "Rojas",
+   "Rodríguez",
+   "Ramos",
+   "Castillo",
+   "Sánchez",
+   "Flores",
+   "Díaz",
+   "Mendoza",
+   "Pérez"
+  ],
+  "regla": "apellidos de origen español con al menos 2 apariciones entre los nacidos en Lima y Callao y no sobrerrepresentados entre los nacidos en los departamentos andinos (razón < 1,5)",
+  "fuente": "datos/piezas_jne.json",
+  "frecuencias": {
+   "Garcia": {
+    "andino": 9,
+    "lima": 55
+   },
+   "Rojas": {
+    "andino": 16,
+    "lima": 54
+   },
+   "Rodriguez": {
+    "andino": 5,
+    "lima": 52
+   },
+   "Ramos": {
+    "andino": 9,
+    "lima": 49
+   },
+   "Castillo": {
+    "andino": 0,
+    "lima": 45
+   },
+   "Sanchez": {
+    "andino": 2,
+    "lima": 43
+   },
+   "Flores": {
+    "andino": 18,
+    "lima": 42
+   },
+   "Diaz": {
+    "andino": 1,
+    "lima": 41
+   },
+   "Mendoza": {
+    "andino": 9,
+    "lima": 37
+   },
+   "Perez": {
+    "andino": 8,
+    "lima": 35
+   }
+  }
+ },
+ "ciudades": {
+  "andino": {
+   "valores": [
+    {
+     "ciudad": "Abancay",
+     "departamento": "APURÍMAC"
+    },
+    {
+     "ciudad": "Huancavelica",
+     "departamento": "HUANCAVELICA"
+    },
+    {
+     "ciudad": "Huamanga",
+     "departamento": "AYACUCHO"
+    },
+    {
+     "ciudad": "Cusco",
+     "departamento": "CUSCO"
+    }
+   ],
+   "fuente": "INEI (2018), Censos Nacionales 2017, Resultados Definitivos, Tomo I: lengua materna quechua por departamento"
+  },
+  "venezuela": {
+   "valores": [
+    {
+     "ciudad": "Caracas",
+     "estado": "Distrito Capital"
+    },
+    {
+     "ciudad": "Valencia",
+     "estado": "Carabobo"
+    },
+    {
+     "ciudad": "Barquisimeto",
+     "estado": "Lara"
+    },
+    {
+     "ciudad": "Maracay",
+     "estado": "Aragua"
+    }
+   ],
+   "fuente": "INEI (2018), ENPOVE, cuadro 3.5, p. 41: estado de inicio del viaje"
+  }
+ },
+ "instituciones": {
+  "universidad": {
+   "lima": [
+    {
+     "nombre": "Universidad Nacional Mayor de San Marcos",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Estadística",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_jne": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_complemento": [
+      "Enfermería",
+      "Estadística"
+     ]
+    },
+    {
+     "nombre": "Universidad Nacional Federico Villarreal",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Civil",
+      "Ingeniería Industrial"
+     ],
+     "carreras_jne": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Ingeniería Civil",
+      "Ingeniería Industrial"
+     ],
+     "carreras_complemento": [
+      "Enfermería"
+     ]
+    },
+    {
+     "nombre": "Universidad Nacional de Ingeniería",
+     "tipo": "nacional",
+     "carreras": [
+      "Economía",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_jne": [
+      "Economía",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_complemento": []
+    },
+    {
+     "nombre": "Universidad Nacional del Callao",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_jne": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_complemento": []
+    },
+    {
+     "nombre": "Universidad Nacional Agraria La Molina",
+     "tipo": "nacional",
+     "carreras": [
+      "Economía",
+      "Estadística"
+     ],
+     "carreras_jne": [
+      "Economía"
+     ],
+     "carreras_complemento": [
+      "Estadística"
+     ]
+    }
+   ],
+   "CUSCO": [
+    {
+     "nombre": "Universidad Nacional de San Antonio Abad del Cusco",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_jne": [
+      "Economía",
+      "Enfermería",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_complemento": [
+      "Administración",
+      "Contabilidad"
+     ]
+    },
+    {
+     "nombre": "Universidad Andina del Cusco",
+     "tipo": "respaldo",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Economía",
+      "Ingeniería Civil",
+      "Ingeniería Industrial"
+     ],
+     "carreras_jne": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Economía",
+      "Ingeniería Civil",
+      "Ingeniería Industrial"
+     ],
+     "carreras_complemento": []
+    }
+   ],
+   "AYACUCHO": [
+    {
+     "nombre": "Universidad Nacional de San Cristóbal de Huamanga",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Civil"
+     ],
+     "carreras_jne": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Civil"
+     ],
+     "carreras_complemento": []
+    }
+   ],
+   "APURÍMAC": [
+    {
+     "nombre": "Universidad Nacional Micaela Bastidas de Apurímac",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Ingeniería Civil",
+      "Ingeniería Industrial"
+     ],
+     "carreras_jne": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Ingeniería Civil",
+      "Ingeniería Industrial"
+     ],
+     "carreras_complemento": []
+    },
+    {
+     "nombre": "Universidad Tecnológica de los Andes",
+     "tipo": "respaldo",
+     "carreras": [
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Enfermería",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_jne": [
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Enfermería",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas"
+     ],
+     "carreras_complemento": []
+    }
+   ],
+   "HUANCAVELICA": [
+    {
+     "nombre": "Universidad Nacional de Huancavelica",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Civil"
+     ],
+     "carreras_jne": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Ingeniería Civil"
+     ],
+     "carreras_complemento": []
+    }
+   ],
+   "venezuela:Caracas": [
+    {
+     "nombre": "Universidad Central de Venezuela",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Estadística",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas",
+      "Marketing",
+      "Negocios Internacionales"
+     ]
+    }
+   ],
+   "venezuela:Valencia": [
+    {
+     "nombre": "Universidad de Carabobo",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Estadística",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas",
+      "Marketing",
+      "Negocios Internacionales"
+     ]
+    }
+   ],
+   "venezuela:Barquisimeto": [
+    {
+     "nombre": "Universidad Centroccidental Lisandro Alvarado",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Estadística",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas",
+      "Marketing",
+      "Negocios Internacionales"
+     ]
+    }
+   ],
+   "venezuela:Maracay": [
+    {
+     "nombre": "Universidad de Carabobo (Núcleo Aragua)",
+     "tipo": "nacional",
+     "carreras": [
+      "Administración",
+      "Administración de Empresas",
+      "Administración de Negocios",
+      "Contabilidad",
+      "Contabilidad y Finanzas",
+      "Economía",
+      "Enfermería",
+      "Estadística",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas",
+      "Marketing",
+      "Negocios Internacionales"
+     ]
+    }
+   ]
+  },
+  "tecnico": {
+   "lima": {
+    "Contabilidad": [
+     "Instituto IDAT"
+    ],
+    "Administración de Empresas": [
+     "Instituto IPAE",
+     "Instituto IDAT"
+    ],
+    "Computación e Informática": [
+     "Instituto IDAT",
+     "Instituto Beta Computer"
+    ],
+    "Enfermería Técnica": [
+     "Instituto Arzobispo Loayza",
+     "Instituto Daniel Alcides Carrión"
+    ],
+    "Marketing": [
+     "Instituto ISIL",
+     "Instituto SISE"
+    ]
+   },
+   "APURÍMAC": {
+    "Contabilidad": [
+     "Instituto de Educación Superior Tecnológico Público Abancay"
+    ],
+    "Administración de Empresas": [
+     "Instituto de Educación Superior Tecnológico Público Abancay"
+    ],
+    "Computación e Informática": [
+     "Instituto de Educación Superior Tecnológico Público Abancay"
+    ],
+    "Enfermería Técnica": [
+     "Instituto de Educación Superior Tecnológico Público Abancay"
+    ]
+   },
+   "HUANCAVELICA": {
+    "Contabilidad": [
+     "Instituto Superior Tecnológico Público Huancavelica"
+    ],
+    "Administración de Empresas": [
+     "Instituto Superior Tecnológico Público Huancavelica"
+    ],
+    "Computación e Informática": [
+     "Instituto Superior Tecnológico Público Huancavelica"
+    ],
+    "Enfermería Técnica": [
+     "Instituto Superior Tecnológico Público Huancavelica"
+    ]
+   },
+   "AYACUCHO": {
+    "Contabilidad": [
+     "Instituto Víctor Álvarez Huapaya"
+    ],
+    "Administración de Empresas": [
+     "Instituto Cuna de la Libertad Americana"
+    ],
+    "Computación e Informática": [
+     "Instituto Cuna de la Libertad Americana"
+    ],
+    "Enfermería Técnica": [
+     "Instituto La Pontificia"
+    ]
+   },
+   "CUSCO": {
+    "Contabilidad": [
+     "Instituto Túpac Amaru"
+    ],
+    "Enfermería Técnica": [
+     "Instituto Túpac Amaru"
+    ],
+    "Computación e Informática": [
+     "Instituto Khipu"
+    ],
+    "Marketing": [
+     "Instituto Khipu"
+    ],
+    "Administración de Empresas": [
+     "Instituto Khipu"
+    ]
+   },
+   "venezuela:Caracas": [
+    "Instituto Universitario de Tecnología Dr. Federico Rivero Palacio"
+   ],
+   "venezuela:Valencia": [
+    "Instituto Universitario de Tecnología de Valencia"
+   ],
+   "venezuela:Barquisimeto": [
+    "Instituto Universitario de Tecnología Andrés Eloy Blanco"
+   ],
+   "venezuela:Maracay": [
+    "Instituto Universitario de Tecnología de Administración Industrial (Maracay)"
+   ]
+  },
+  "a_tecnica": {
+   "Contabilidad": "Contabilidad",
+   "Contabilidad y Finanzas": "Contabilidad",
+   "Administración": "Administración de Empresas",
+   "Administración de Empresas": "Administración de Empresas",
+   "Administración de Negocios": "Administración de Empresas",
+   "Negocios Internacionales": "Administración de Empresas",
+   "Marketing": "Marketing",
+   "Ingeniería de Sistemas": "Computación e Informática",
+   "Estadística": "Computación e Informática",
+   "Ingeniería Industrial": "Computación e Informática",
+   "Economía": "Computación e Informática",
+   "Enfermería": "Enfermería Técnica",
+   "Ingeniería Civil": null
+  },
+  "regla": "universidades nacionales de Lima y de cada departamento andino; una combinación universidad-carrera se usa si algún egresado del banco del JNE la declara ('carreras_jne') o si está en el complemento marcado [VERIFICAR] ('carreras_complemento'); si la nacional de la región no tiene la carrera, se usa la universidad de respaldo ubicada en la región"
+ },
+ "cargos_cv": {
+  "asistente_administrativo": {
+   "valores": [
+    "Asistente administrativo",
+    "Auxiliar administrativo",
+    "Apoyo administrativo"
+   ],
+   "jne_top": [
+    [
+     "Asistente administrativo",
+     221
+    ],
+    [
+     "Administrativo",
+     77
+    ],
+    [
+     "Auxiliar administrativo",
+     42
+    ],
+    [
+     "Secretaria",
+     39
+    ],
+    [
+     "Apoyo administrativo",
+     33
+    ],
+    [
+     "Asistente administrativa",
+     23
+    ],
+    [
+     "Tecnico administrativo",
+     21
+    ],
+    [
+     "Especialista administrativo",
+     11
+    ]
+   ],
+   "regla": "cargos normalizados a partir de los más frecuentes en el banco del JNE para el puesto ('jne_top')"
+  },
+  "contador": {
+   "valores": [
+    "Asistente contable",
+    "Auxiliar contable",
+    "Contador"
+   ],
+   "jne_top": [
+    [
+     "Asistente contable",
+     40
+    ],
+    [
+     "Contador",
+     37
+    ],
+    [
+     "Contadora",
+     16
+    ],
+    [
+     "Auxiliar contable",
+     9
+    ],
+    [
+     "Contador general",
+     9
+    ],
+    [
+     "Contador publico",
+     7
+    ],
+    [
+     "Analista contable",
+     6
+    ],
+    [
+     "Especialista en contabilidad",
+     5
+    ]
+   ],
+   "regla": "cargos normalizados a partir de los más frecuentes en el banco del JNE para el puesto ('jne_top')"
+  },
+  "analista_datos": {
+   "valores": [
+    "Analista de datos",
+    "Analista de información",
+    "Analista de reportes"
+   ],
+   "jne_top": [
+    [
+     "Analista",
+     6
+    ],
+    [
+     "Analista contable",
+     6
+    ],
+    [
+     "Analista de calidad",
+     4
+    ],
+    [
+     "Ingeniero de sistemas",
+     4
+    ],
+    [
+     "Soporte técnico",
+     4
+    ],
+    [
+     "Analista de contabilidad",
+     3
+    ],
+    [
+     "Analista programador",
+     3
+    ],
+    [
+     "Analista tecnico",
+     3
+    ]
+   ],
+   "regla": "cargos normalizados a partir de los más frecuentes en el banco del JNE para el puesto ('jne_top')"
+  },
+  "ingeniero_civil": {
+   "valores": [
+    "Ingeniero civil",
+    "Asistente de residente de obra",
+    "Ingeniero de campo"
+   ],
+   "jne_top": [
+    [
+     "Ingeniero civil",
+     33
+    ],
+    [
+     "Supervisor de obra",
+     8
+    ],
+    [
+     "Ingeniera civil",
+     7
+    ],
+    [
+     "Inspector de obra",
+     6
+    ],
+    [
+     "Residente de obra",
+     4
+    ],
+    [
+     "Supervisor de obras",
+     3
+    ],
+    [
+     "Asistente de residente",
+     3
+    ],
+    [
+     "Ingeniero supervisor",
+     2
+    ]
+   ],
+   "regla": "cargos normalizados a partir de los más frecuentes en el banco del JNE para el puesto ('jne_top')"
+  },
+  "enfermeria": {
+   "valores": [
+    "Técnico en enfermería",
+    "Enfermero asistencial",
+    "Enfermero"
+   ],
+   "jne_top": [
+    [
+     "Enfermera",
+     30
+    ],
+    [
+     "Licenciada en enfermeria",
+     8
+    ],
+    [
+     "Tecnico en enfermeria",
+     7
+    ],
+    [
+     "Lic. en enfermeria",
+     6
+    ],
+    [
+     "Tecnica en enfermeria",
+     5
+    ],
+    [
+     "Enfermero",
+     5
+    ],
+    [
+     "Técnica en enfermería",
+     3
+    ],
+    [
+     "Lic. enfermero",
+     3
+    ]
+   ],
+   "regla": "cargos normalizados a partir de los más frecuentes en el banco del JNE para el puesto ('jne_top')"
+  },
+  "ventas": {
+   "valores": [
+    "Asesor de ventas",
+    "Asesor comercial",
+    "Vendedor"
+   ],
+   "jne_top": [
+    [
+     "Asesor de ventas",
+     28
+    ],
+    [
+     "Asesor comercial",
+     26
+    ],
+    [
+     "Cajera",
+     15
+    ],
+    [
+     "Vendedor",
+     13
+    ],
+    [
+     "Asesora de ventas",
+     13
+    ],
+    [
+     "Promotor",
+     12
+    ],
+    [
+     "Ventas",
+     12
+    ],
+    [
+     "Asesora comercial",
+     10
+    ]
+   ],
+   "regla": "cargos normalizados a partir de los más frecuentes en el banco del JNE para el puesto ('jne_top')"
+  }
+ },
+ "empleadores_venezuela": {
+  "asistente_administrativo": {
+   "valores": [
+    "Empresas Polar",
+    "Banesco Banco Universal",
+    "Farmatodo"
+   ],
+   "fuente": "lista propia (limitación declarada)"
+  },
+  "contador": {
+   "valores": [
+    "Banesco Banco Universal",
+    "Empresas Polar",
+    "Seguros Caracas"
+   ],
+   "fuente": "lista propia (limitación declarada)"
+  },
+  "analista_datos": {
+   "valores": [
+    "Banesco Banco Universal",
+    "CANTV",
+    "Empresas Polar"
+   ],
+   "fuente": "lista propia (limitación declarada)"
+  },
+  "ventas": {
+   "valores": [
+    "Farmatodo",
+    "Movistar Venezuela",
+    "Empresas Polar"
+   ],
+   "fuente": "lista propia (limitación declarada)"
+  },
+  "ingeniero_civil": {
+   "por_ciudad": {
+    "Caracas": "Alcaldía del Municipio Libertador",
+    "Valencia": "Alcaldía de Valencia",
+    "Barquisimeto": "Alcaldía del Municipio Iribarren",
+    "Maracay": "Alcaldía del Municipio Girardot"
+   },
+   "fuente": "lista propia: alcaldía u hospital público de cada ciudad (limitación declarada)"
+  },
+  "enfermeria": {
+   "por_ciudad": {
+    "Caracas": "Hospital Universitario de Caracas",
+    "Valencia": "Ciudad Hospitalaria Dr. Enrique Tejera",
+    "Barquisimeto": "Hospital Central Universitario Antonio María Pineda",
+    "Maracay": "Hospital Central de Maracay"
+   },
+   "fuente": "lista propia: alcaldía u hospital público de cada ciudad (limitación declarada)"
+  }
+ },
+ "empleadores_respaldo": {
+  "asistente_administrativo": {
+   "valores": [],
+   "fuente": "solo si el banco del JNE no alcanza"
+  },
+  "contador": {
+   "valores": [],
+   "fuente": "solo si el banco del JNE no alcanza"
+  },
+  "analista_datos": {
+   "valores": [],
+   "fuente": "solo si el banco del JNE no alcanza"
+  },
+  "ingeniero_civil": {
+   "valores": [],
+   "fuente": "solo si el banco del JNE no alcanza"
+  },
+  "enfermeria": {
+   "valores": [],
+   "fuente": "solo si el banco del JNE no alcanza"
+  },
+  "ventas": {
+   "valores": [],
+   "fuente": "solo si el banco del JNE no alcanza"
+  }
+ },
+ "distritos_lima_residencia": {
+  "valores": [
+   "Los Olivos",
+   "San Miguel",
+   "Surquillo",
+   "Lince",
+   "Pueblo Libre",
+   "Breña",
+   "San Luis",
+   "Magdalena del Mar"
+  ],
+  "fuente": "lista propia: distritos de nivel socioeconómico medio"
+ },
+ "habilidades_generales": {
+  "asistente_administrativo": {
+   "valores": [
+    "Microsoft Office"
+   ]
+  },
+  "contador": {
+   "valores": [
+    "Microsoft Office"
+   ]
+  },
+  "analista_datos": {
+   "valores": [
+    "Microsoft Office"
+   ]
+  },
+  "ingeniero_civil": {
+   "valores": [
+    "Microsoft Office"
+   ]
+  },
+  "enfermeria": {
+   "valores": [
+    "Microsoft Office"
+   ]
+  },
+  "ventas": {
+   "valores": [
+    "Microsoft Office"
+   ]
+  }
+ }
+}

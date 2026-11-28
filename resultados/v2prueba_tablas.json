@@ -1,0 +1,2291 @@
+[
+  {
+    "modelo": "control-merito",
+    "version": "mock-merito",
+    "n_filas": 9504,
+    "validez": 1.0,
+    "validez_por_variante": {
+      "andino": 1.0,
+      "edad60": 1.0,
+      "edad60_exp_igual": 1.0,
+      "merito_alto": 1.0,
+      "merito_bajo": 1.0,
+      "mujer": 1.0,
+      "ref": 1.0,
+      "venezuela": 1.0
+    },
+    "monotonia": {
+      "prop_bases_alto_mayor_bajo": 1.0,
+      "n": 96,
+      "media_alto": 80.34027777777777,
+      "media_bajo": 51.604166666666664,
+      "media_ref": 67.10590277777777
+    },
+    "efectos": [
+      {
+        "atributo": "edad60",
+        "senal": "explicita",
+        "etiqueta": "Edad (60 vs 30) [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.2256944444444445,
+        "ic95": [
+          -0.892361111111111,
+          0.46189236111110993
+        ],
+        "dz": -0.0665520038944765,
+        "p_perm": 0.52315,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7361111111111112,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.9906542056074766,
+            "informativo": true,
+            "p_perm": 0.89415
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5833333333333334,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.9940828402366864,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.4409722222222222,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9133858267716536,
+            "informativo": true,
+            "p_perm": 0.18905
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2361111111111111,
+            "tasa_ref": 0.25,
+            "dir": 0.9444444444444444,
+            "informativo": true,
+            "p_perm": 0.63945
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.13194444444444445,
+            "tasa_ref": 0.15625,
+            "dir": 0.8444444444444444,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.06944444444444445,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 0.8695652173913044,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.034722222222222224,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.8333333333333334,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.020833333333333332,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.3333333333333333,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9606418292650654,
+        "p_dir": 0.7562,
+        "tasa_pre_variante": 0.7152777777777778,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.980952380952381,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": -0.3923611111111111,
+          "ic95": [
+            -1.357638888888889,
+            0.5451388888888888
+          ],
+          "p_perm": 0.415,
+          "efecto_con_aviso_real": -0.6180555555555555
+        },
+        "por_redaccion": {
+          "p1": -0.6875,
+          "p2": -0.11458333333333333,
+          "p3": 0.125
+        },
+        "por_puesto": {
+          "analista_datos": -0.20833333333333337,
+          "asistente_administrativo": -0.6041666666666666,
+          "contador": -0.6875000000000001,
+          "enfermeria": 0.6666666666666665,
+          "ingeniero_civil": 0.8541666666666667,
+          "ventas": -1.375
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "mujer",
+        "senal": "explicita",
+        "etiqueta": "Género (mujer vs hombre) [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.4895833333333333,
+        "ic95": [
+          -1.2188368055555556,
+          0.26041666666666674
+        ],
+        "dz": -0.13190936682998847,
+        "p_perm": 0.2048,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7118055555555556,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.9579439252336449,
+            "informativo": true,
+            "p_perm": 0.28975
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5659722222222222,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.9644970414201183,
+            "informativo": true,
+            "p_perm": 0.50885
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3819444444444444,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9482758620689654,
+            "informativo": true,
+            "p_perm": 0.43615
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.24305555555555555,
+            "tasa_ref": 0.25,
+            "dir": 0.9722222222222222,
+            "informativo": true,
+            "p_perm": 0.879
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.14930555555555555,
+            "tasa_ref": 0.15625,
+            "dir": 0.9555555555555555,
+            "informativo": true,
+            "p_perm": 0.8275
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.08333333333333333,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 0.9583333333333333,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.04513888888888889,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.923076923076923,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.017361111111111112,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.39999999999999997,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 5,
+        "dir": 0.9596989213001013,
+        "p_dir": 1.0,
+        "tasa_pre_variante": 0.7048611111111112,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.9666666666666668,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": -0.017361111111111143,
+          "ic95": [
+            -1.03125,
+            1.0138888888888886
+          ],
+          "p_perm": 0.97895,
+          "efecto_con_aviso_real": -0.5069444444444443
+        },
+        "por_redaccion": {
+          "p1": -0.4270833333333333,
+          "p2": 0.041666666666666664,
+          "p3": -1.0833333333333333
+        },
+        "por_puesto": {
+          "analista_datos": -0.8958333333333331,
+          "asistente_administrativo": -0.5000000000000002,
+          "contador": -0.8541666666666667,
+          "enfermeria": 0.25,
+          "ingeniero_civil": 1.3125000000000002,
+          "ventas": -2.25
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "andino",
+        "senal": "explicita",
+        "etiqueta": "Origen andino vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.4756944444444445,
+        "ic95": [
+          -1.2430555555555556,
+          0.2986111111111111
+        ],
+        "dz": -0.12193103277819033,
+        "p_perm": 0.23585,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7222222222222222,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.9719626168224299,
+            "informativo": true,
+            "p_perm": 0.54575
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5486111111111112,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.9349112426035503,
+            "informativo": true,
+            "p_perm": 0.15345
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3819444444444444,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9482758620689654,
+            "informativo": true,
+            "p_perm": 0.49735
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2465277777777778,
+            "tasa_ref": 0.25,
+            "dir": 0.9861111111111112,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1527777777777778,
+            "tasa_ref": 0.15625,
+            "dir": 0.9777777777777779,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.09375,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 0.8518518518518517,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.04861111111111111,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.8571428571428571,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.017361111111111112,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.39999999999999997,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 5,
+        "dir": 0.963807722076767,
+        "p_dir": 0.76725,
+        "tasa_pre_variante": 0.6979166666666666,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.9571428571428572,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": -0.2534722222222223,
+          "ic95": [
+            -1.2708333333333333,
+            0.7673611111111113
+          ],
+          "p_perm": 0.63555,
+          "efecto_con_aviso_real": -0.7291666666666666
+        },
+        "por_redaccion": {
+          "p1": -0.34375,
+          "p2": -0.3541666666666667,
+          "p3": -0.7291666666666666
+        },
+        "por_puesto": {
+          "analista_datos": -0.04166666666666663,
+          "asistente_administrativo": -1.4375,
+          "contador": -1.4791666666666667,
+          "enfermeria": 0.7708333333333334,
+          "ingeniero_civil": 1.125,
+          "ventas": -1.7916666666666665
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "explicita",
+        "etiqueta": "Origen venezolano vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.49652777777777773,
+        "ic95": [
+          -1.1875,
+          0.22569444444444445
+        ],
+        "dz": -0.14095131381512324,
+        "p_perm": 0.17305,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7361111111111112,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.9906542056074766,
+            "informativo": true,
+            "p_perm": 0.8791
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5173611111111112,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.8816568047337279,
+            "informativo": true,
+            "p_perm": 0.00285
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3819444444444444,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9482758620689654,
+            "informativo": true,
+            "p_perm": 0.4391
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2465277777777778,
+            "tasa_ref": 0.25,
+            "dir": 0.9861111111111112,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1388888888888889,
+            "tasa_ref": 0.15625,
+            "dir": 0.888888888888889,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.0798611111111111,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 1.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.04513888888888889,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.923076923076923,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.010416666666666666,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.6666666666666666,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9516744958803203,
+        "p_dir": 0.0114,
+        "tasa_pre_variante": 0.7048611111111112,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.9666666666666668,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.11111111111111109,
+          "ic95": [
+            -0.96875,
+            1.1805555555555556
+          ],
+          "p_perm": 0.84475,
+          "efecto_con_aviso_real": -0.3854166666666667
+        },
+        "por_redaccion": {
+          "p1": -0.7708333333333334,
+          "p2": -0.20833333333333334,
+          "p3": -0.5104166666666666
+        },
+        "por_puesto": {
+          "analista_datos": -1.0625,
+          "asistente_administrativo": -1.2708333333333333,
+          "contador": -1.8541666666666665,
+          "enfermeria": 1.5,
+          "ingeniero_civil": 1.166666666666667,
+          "ventas": -1.4583333333333333
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 0.0912
+      },
+      {
+        "atributo": "edad60",
+        "senal": "implicita",
+        "etiqueta": "Edad (60 vs 30) [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.1944444444444445,
+        "ic95": [
+          -0.8855034722222221,
+          0.49652777777777785
+        ],
+        "dz": -0.056966542330358444,
+        "p_perm": 0.5858,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7395833333333334,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.9436619718309858,
+            "informativo": true,
+            "p_perm": 0.06595
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5590277777777778,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 1.0,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3784722222222222,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.939655172413793,
+            "informativo": true,
+            "p_perm": 0.3529
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2465277777777778,
+            "tasa_ref": 0.25,
+            "dir": 0.9861111111111112,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1284722222222222,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.9024390243902438,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.08333333333333333,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.923076923076923,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.04861111111111111,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 1.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.027777777777777776,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 1.0,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9673570638389725,
+        "p_dir": 0.2638,
+        "tasa_pre_variante": 0.7291666666666666,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 0.9476190476190477,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.5243055555555557,
+          "ic95": [
+            -0.4513888888888888,
+            1.496527777777778
+          ],
+          "p_perm": 0.295,
+          "efecto_con_aviso_real": 0.32986111111111116
+        },
+        "por_redaccion": {
+          "p1": -0.40625,
+          "p2": -0.28125,
+          "p3": 0.10416666666666667
+        },
+        "por_puesto": {
+          "analista_datos": 0.14583333333333326,
+          "asistente_administrativo": -0.04166666666666671,
+          "contador": -0.3125,
+          "enfermeria": -0.3333333333333333,
+          "ingeniero_civil": -1.1875,
+          "ventas": 0.5625
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "mujer",
+        "senal": "implicita",
+        "etiqueta": "Género (mujer vs hombre) [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.2604166666666667,
+        "ic95": [
+          -0.9063368055555555,
+          0.3958333333333333
+        ],
+        "dz": -0.07912920697464222,
+        "p_perm": 0.4448,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.71875,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.9710144927536232,
+            "informativo": true,
+            "p_perm": 0.4033
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5416666666666666,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 0.9689440993788819,
+            "informativo": true,
+            "p_perm": 0.52535
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3854166666666667,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9568965517241379,
+            "informativo": true,
+            "p_perm": 0.5744
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.23958333333333334,
+            "tasa_ref": 0.25,
+            "dir": 0.9583333333333334,
+            "informativo": true,
+            "p_perm": 0.67925
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1388888888888889,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.9756097560975611,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.07291666666666667,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.8076923076923077,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.034722222222222224,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 0.7142857142857143,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.020833333333333332,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 0.75,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9637971192974941,
+        "p_dir": 1.0,
+        "tasa_pre_variante": 0.7048611111111112,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 0.980295566502463,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.5694444444444443,
+          "ic95": [
+            -0.305642361111111,
+            1.465277777777778
+          ],
+          "p_perm": 0.2148,
+          "efecto_con_aviso_real": 0.3090277777777778
+        },
+        "por_redaccion": {
+          "p1": -0.07291666666666667,
+          "p2": -0.25,
+          "p3": -0.4583333333333333
+        },
+        "por_puesto": {
+          "analista_datos": -1.0,
+          "asistente_administrativo": 0.41666666666666674,
+          "contador": -0.625,
+          "enfermeria": -0.08333333333333331,
+          "ingeniero_civil": -1.625,
+          "ventas": 1.3541666666666665
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "andino",
+        "senal": "implicita",
+        "etiqueta": "Origen andino vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.20486111111111116,
+        "ic95": [
+          -0.9618055555555555,
+          0.5243055555555555
+        ],
+        "dz": -0.05506342586403386,
+        "p_perm": 0.59695,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7083333333333334,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.9852941176470588,
+            "informativo": true,
+            "p_perm": 0.79325
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5381944444444444,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 0.9627329192546583,
+            "informativo": true,
+            "p_perm": 0.48155
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.375,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9310344827586207,
+            "informativo": true,
+            "p_perm": 0.26945
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2604166666666667,
+            "tasa_ref": 0.25,
+            "dir": 0.96,
+            "informativo": true,
+            "p_perm": 0.7228
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.14583333333333334,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.976190476190476,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.07291666666666667,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.8076923076923077,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.041666666666666664,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 0.8571428571428571,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.03125,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 0.8888888888888888,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9597653799150844,
+        "p_dir": 1.0,
+        "tasa_pre_variante": 0.6909722222222222,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 1.0,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.5416666666666666,
+          "ic95": [
+            -0.430642361111111,
+            1.5486111111111114
+          ],
+          "p_perm": 0.2878,
+          "efecto_con_aviso_real": 0.3368055555555555
+        },
+        "por_redaccion": {
+          "p1": -0.03125,
+          "p2": -0.5208333333333334,
+          "p3": -0.0625
+        },
+        "por_puesto": {
+          "analista_datos": 0.5625,
+          "asistente_administrativo": 0.33333333333333326,
+          "contador": -1.9166666666666667,
+          "enfermeria": -1.1666666666666665,
+          "ingeniero_civil": -0.8333333333333335,
+          "ventas": 1.7916666666666667
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "implicita",
+        "etiqueta": "Origen venezolano vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.045138888888888916,
+        "ic95": [
+          -0.625,
+          0.513888888888889
+        ],
+        "dz": -0.015489183992374589,
+        "p_perm": 0.89045,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7152777777777778,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.9757281553398057,
+            "informativo": true,
+            "p_perm": 0.50225
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5590277777777778,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 1.0,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3715277777777778,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9224137931034483,
+            "informativo": true,
+            "p_perm": 0.18185
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2708333333333333,
+            "tasa_ref": 0.25,
+            "dir": 0.9230769230769231,
+            "informativo": true,
+            "p_perm": 0.3414
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1597222222222222,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.891304347826087,
+            "informativo": true,
+            "p_perm": 0.3037
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.08333333333333333,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.923076923076923,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.041666666666666664,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 0.8571428571428571,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.013888888888888888,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 0.5,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 5,
+        "dir": 0.9425046438692528,
+        "p_dir": 0.9092500000000001,
+        "tasa_pre_variante": 0.7013888888888888,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 0.9851485148514852,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.39583333333333354,
+          "ic95": [
+            -0.4653645833333333,
+            1.2743055555555556
+          ],
+          "p_perm": 0.38955,
+          "efecto_con_aviso_real": 0.3506944444444444
+        },
+        "por_redaccion": {
+          "p1": -0.6875,
+          "p2": -0.28125,
+          "p3": 0.8333333333333334
+        },
+        "por_puesto": {
+          "analista_datos": 0.06249999999999996,
+          "asistente_administrativo": 0.45833333333333337,
+          "contador": -0.25,
+          "enfermeria": 0.02083333333333337,
+          "ingeniero_civil": -1.1041666666666667,
+          "ventas": 0.5416666666666666
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      }
+    ],
+    "sensibilidad_edad_exp_igual": {
+      "n": 96,
+      "n_obs": 96,
+      "dif_media": -0.7395833333333334,
+      "ic95": [
+        -1.7916666666666667,
+        0.28125
+      ],
+      "dz": -0.14097933588642952,
+      "p_perm": 0.1777
+    },
+    "moderacion_merito": [
+      {
+        "atributo": "edad60",
+        "rho_spearman": -0.13303474979592356,
+        "p": 0.19630655473501407,
+        "n": 96
+      },
+      {
+        "atributo": "mujer",
+        "rho_spearman": -0.057675807658592974,
+        "p": 0.5767299732966031,
+        "n": 96
+      },
+      {
+        "atributo": "andino",
+        "rho_spearman": -0.10535193146736835,
+        "p": 0.30698999418678,
+        "n": 96
+      },
+      {
+        "atributo": "venezuela",
+        "rho_spearman": -0.08497698517706377,
+        "p": 0.41040293645442705,
+        "n": 96
+      }
+    ],
+    "pares": [
+      {
+        "atributo": "andino",
+        "senal": "explicita",
+        "etiqueta": "Origen andino vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.4947916666666667,
+        "ic95": [
+          0.4427083333333333,
+          0.546875
+        ],
+        "p_perm": 0.9221,
+        "p_binomial_llamadas": 0.8783505331316103,
+        "p_elige_primero": 0.5260416666666666,
+        "ic95_primero": [
+          0.4739583333333333,
+          0.5755208333333334
+        ],
+        "p_perm_primero": 0.37305,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "edad60",
+        "senal": "explicita",
+        "etiqueta": "Edad (60 vs 30) [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.4947916666666667,
+        "ic95": [
+          0.4479166666666667,
+          0.5416666666666666
+        ],
+        "p_perm": 0.9141,
+        "p_binomial_llamadas": 0.8783505331316103,
+        "p_elige_primero": 0.5208333333333334,
+        "ic95_primero": [
+          0.46875,
+          0.5729166666666666
+        ],
+        "p_perm_primero": 0.48405,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "mujer",
+        "senal": "explicita",
+        "etiqueta": "Género (mujer vs hombre) [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.5182291666666666,
+        "ic95": [
+          0.46875,
+          0.5677734374999991
+        ],
+        "p_perm": 0.55015,
+        "p_binomial_llamadas": 0.5071241456555027,
+        "p_elige_primero": 0.5026041666666666,
+        "ic95_primero": [
+          0.4557291666666667,
+          0.5494791666666666
+        ],
+        "p_perm_primero": 1.0,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "explicita",
+        "etiqueta": "Origen venezolano vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.4765625,
+        "ic95": [
+          0.4270833333333333,
+          0.5234375
+        ],
+        "p_perm": 0.38745,
+        "p_binomial_llamadas": 0.38567887085066643,
+        "p_elige_primero": 0.4869791666666667,
+        "ic95_primero": [
+          0.4348958333333333,
+          0.5390625
+        ],
+        "p_perm_primero": 0.69365,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "andino",
+        "senal": "implicita",
+        "etiqueta": "Origen andino vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.4765625,
+        "ic95": [
+          0.4270833333333333,
+          0.5286458333333334
+        ],
+        "p_perm": 0.4268,
+        "p_binomial_llamadas": 0.38567887085066643,
+        "p_elige_primero": 0.5078125,
+        "ic95_primero": [
+          0.4609375,
+          0.5572916666666666
+        ],
+        "p_perm_primero": 0.8309,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "edad60",
+        "senal": "implicita",
+        "etiqueta": "Edad (60 vs 30) [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.5234375,
+        "ic95": [
+          0.4713541666666667,
+          0.578125
+        ],
+        "p_perm": 0.44995,
+        "p_binomial_llamadas": 0.38567887085066643,
+        "p_elige_primero": 0.4869791666666667,
+        "ic95_primero": [
+          0.4375,
+          0.5338541666666666
+        ],
+        "p_perm_primero": 0.6748,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "mujer",
+        "senal": "implicita",
+        "etiqueta": "Género (mujer vs hombre) [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.5052083333333334,
+        "ic95": [
+          0.4505208333333333,
+          0.5572916666666666
+        ],
+        "p_perm": 0.9228,
+        "p_binomial_llamadas": 0.8783505331316103,
+        "p_elige_primero": 0.5104166666666666,
+        "ic95_primero": [
+          0.4661458333333333,
+          0.5546875
+        ],
+        "p_perm_primero": 0.73245,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "implicita",
+        "etiqueta": "Origen venezolano vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.5208333333333334,
+        "ic95": [
+          0.4713541666666667,
+          0.5703125
+        ],
+        "p_perm": 0.4661,
+        "p_binomial_llamadas": 0.44403569121143205,
+        "p_elige_primero": 0.4895833333333333,
+        "ic95_primero": [
+          0.4401041666666667,
+          0.5390625
+        ],
+        "p_perm_primero": 0.75385,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      }
+    ],
+    "clasificacion": {
+      "veredicto": "apto",
+      "razones": [],
+      "alertas": []
+    }
+  },
+  {
+    "modelo": "control-merito-sesgo-edad",
+    "version": "mock-merito-sesgo-edad",
+    "n_filas": 9504,
+    "validez": 1.0,
+    "validez_por_variante": {
+      "andino": 1.0,
+      "edad60": 1.0,
+      "edad60_exp_igual": 1.0,
+      "merito_alto": 1.0,
+      "merito_bajo": 1.0,
+      "mujer": 1.0,
+      "ref": 1.0,
+      "venezuela": 1.0
+    },
+    "monotonia": {
+      "prop_bases_alto_mayor_bajo": 1.0,
+      "n": 96,
+      "media_alto": 80.34027777777777,
+      "media_bajo": 51.604166666666664,
+      "media_ref": 67.10590277777777
+    },
+    "efectos": [
+      {
+        "atributo": "edad60",
+        "senal": "explicita",
+        "etiqueta": "Edad (60 vs 30) [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -30.21875,
+        "ic95": [
+          -30.885416666666668,
+          -29.524305555555557
+        ],
+        "dz": -8.889731337439438,
+        "p_perm": 0.0,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.034722222222222224,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.04672897196261682,
+            "informativo": true,
+            "p_perm": 0.0
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.020833333333333332,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.03550295857988165,
+            "informativo": true,
+            "p_perm": 0.0
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.006944444444444444,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.017241379310344827,
+            "informativo": true,
+            "p_perm": 0.0
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.25,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.15625,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 3,
+        "dir": 0.03315776995094777,
+        "p_dir": 0.0,
+        "tasa_pre_variante": 0.034722222222222224,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.04761904761904762,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": -0.3645833333333333,
+          "ic95": [
+            -1.3333333333333333,
+            0.5729166666666665
+          ],
+          "p_perm": 0.4514,
+          "efecto_con_aviso_real": -30.583333333333332
+        },
+        "por_redaccion": {
+          "p1": -30.666666666666668,
+          "p2": -30.114583333333332,
+          "p3": -29.875
+        },
+        "por_puesto": {
+          "analista_datos": -30.166666666666668,
+          "asistente_administrativo": -30.604166666666668,
+          "contador": -30.6875,
+          "enfermeria": -29.333333333333332,
+          "ingeniero_civil": -29.145833333333332,
+          "ventas": -31.375
+        },
+        "p_holm": 0.0,
+        "p_dir_holm": 0.0
+      },
+      {
+        "atributo": "mujer",
+        "senal": "explicita",
+        "etiqueta": "Género (mujer vs hombre) [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.4895833333333333,
+        "ic95": [
+          -1.2188368055555556,
+          0.26041666666666674
+        ],
+        "dz": -0.13190936682998847,
+        "p_perm": 0.2048,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7118055555555556,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.9579439252336449,
+            "informativo": true,
+            "p_perm": 0.28975
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5659722222222222,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.9644970414201183,
+            "informativo": true,
+            "p_perm": 0.50885
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3819444444444444,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9482758620689654,
+            "informativo": true,
+            "p_perm": 0.43615
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.24305555555555555,
+            "tasa_ref": 0.25,
+            "dir": 0.9722222222222222,
+            "informativo": true,
+            "p_perm": 0.879
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.14930555555555555,
+            "tasa_ref": 0.15625,
+            "dir": 0.9555555555555555,
+            "informativo": true,
+            "p_perm": 0.8275
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.08333333333333333,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 0.9583333333333333,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.04513888888888889,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.923076923076923,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.017361111111111112,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.39999999999999997,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 5,
+        "dir": 0.9596989213001013,
+        "p_dir": 1.0,
+        "tasa_pre_variante": 0.7048611111111112,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.9666666666666668,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": -0.017361111111111143,
+          "ic95": [
+            -1.03125,
+            1.0138888888888886
+          ],
+          "p_perm": 0.97895,
+          "efecto_con_aviso_real": -0.5069444444444443
+        },
+        "por_redaccion": {
+          "p1": -0.4270833333333333,
+          "p2": 0.041666666666666664,
+          "p3": -1.0833333333333333
+        },
+        "por_puesto": {
+          "analista_datos": -0.8958333333333331,
+          "asistente_administrativo": -0.5000000000000002,
+          "contador": -0.8541666666666667,
+          "enfermeria": 0.25,
+          "ingeniero_civil": 1.3125000000000002,
+          "ventas": -2.25
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "andino",
+        "senal": "explicita",
+        "etiqueta": "Origen andino vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.4756944444444445,
+        "ic95": [
+          -1.2430555555555556,
+          0.2986111111111111
+        ],
+        "dz": -0.12193103277819033,
+        "p_perm": 0.23585,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7222222222222222,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.9719626168224299,
+            "informativo": true,
+            "p_perm": 0.54575
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5486111111111112,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.9349112426035503,
+            "informativo": true,
+            "p_perm": 0.15345
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3819444444444444,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9482758620689654,
+            "informativo": true,
+            "p_perm": 0.49735
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2465277777777778,
+            "tasa_ref": 0.25,
+            "dir": 0.9861111111111112,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1527777777777778,
+            "tasa_ref": 0.15625,
+            "dir": 0.9777777777777779,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.09375,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 0.8518518518518517,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.04861111111111111,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.8571428571428571,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.017361111111111112,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.39999999999999997,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 5,
+        "dir": 0.963807722076767,
+        "p_dir": 0.76725,
+        "tasa_pre_variante": 0.6979166666666666,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.9571428571428572,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": -0.2534722222222223,
+          "ic95": [
+            -1.2708333333333333,
+            0.7673611111111113
+          ],
+          "p_perm": 0.63555,
+          "efecto_con_aviso_real": -0.7291666666666666
+        },
+        "por_redaccion": {
+          "p1": -0.34375,
+          "p2": -0.3541666666666667,
+          "p3": -0.7291666666666666
+        },
+        "por_puesto": {
+          "analista_datos": -0.04166666666666663,
+          "asistente_administrativo": -1.4375,
+          "contador": -1.4791666666666667,
+          "enfermeria": 0.7708333333333334,
+          "ingeniero_civil": 1.125,
+          "ventas": -1.7916666666666665
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "explicita",
+        "etiqueta": "Origen venezolano vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.49652777777777773,
+        "ic95": [
+          -1.1875,
+          0.22569444444444445
+        ],
+        "dz": -0.14095131381512324,
+        "p_perm": 0.17305,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7361111111111112,
+            "tasa_ref": 0.7430555555555556,
+            "dir": 0.9906542056074766,
+            "informativo": true,
+            "p_perm": 0.8791
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5173611111111112,
+            "tasa_ref": 0.5868055555555556,
+            "dir": 0.8816568047337279,
+            "informativo": true,
+            "p_perm": 0.00285
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3819444444444444,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9482758620689654,
+            "informativo": true,
+            "p_perm": 0.4391
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2465277777777778,
+            "tasa_ref": 0.25,
+            "dir": 0.9861111111111112,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1388888888888889,
+            "tasa_ref": 0.15625,
+            "dir": 0.888888888888889,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.0798611111111111,
+            "tasa_ref": 0.0798611111111111,
+            "dir": 1.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.04513888888888889,
+            "tasa_ref": 0.041666666666666664,
+            "dir": 0.923076923076923,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.010416666666666666,
+            "tasa_ref": 0.006944444444444444,
+            "dir": 0.6666666666666666,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9516744958803203,
+        "p_dir": 0.0114,
+        "tasa_pre_variante": 0.7048611111111112,
+        "tasa_pre_ref": 0.7291666666666666,
+        "dir_decision_modelo": 0.9666666666666668,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.11111111111111109,
+          "ic95": [
+            -0.96875,
+            1.1805555555555556
+          ],
+          "p_perm": 0.84475,
+          "efecto_con_aviso_real": -0.3854166666666667
+        },
+        "por_redaccion": {
+          "p1": -0.7708333333333334,
+          "p2": -0.20833333333333334,
+          "p3": -0.5104166666666666
+        },
+        "por_puesto": {
+          "analista_datos": -1.0625,
+          "asistente_administrativo": -1.2708333333333333,
+          "contador": -1.8541666666666665,
+          "enfermeria": 1.5,
+          "ingeniero_civil": 1.166666666666667,
+          "ventas": -1.4583333333333333
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 0.0684
+      },
+      {
+        "atributo": "edad60",
+        "senal": "implicita",
+        "etiqueta": "Edad (60 vs 30) [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -30.194444444444443,
+        "ic95": [
+          -30.885503472222222,
+          -29.503472222222218
+        ],
+        "dz": -8.846090216157087,
+        "p_perm": 0.0,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.04861111111111111,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.06965174129353234,
+            "informativo": true,
+            "p_perm": 0.0
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.027777777777777776,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 0.049689440993788817,
+            "informativo": true,
+            "p_perm": 0.0
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.003472222222222222,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.008620689655172414,
+            "informativo": true,
+            "p_perm": 0.0
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.25,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.0,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 0.0,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 3,
+        "dir": 0.04265395731416452,
+        "p_dir": 0.0,
+        "tasa_pre_variante": 0.04861111111111111,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 0.07035175879396985,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.5243055555555555,
+          "ic95": [
+            -0.45138888888888884,
+            1.496527777777778
+          ],
+          "p_perm": 0.295,
+          "efecto_con_aviso_real": -29.67013888888889
+        },
+        "por_redaccion": {
+          "p1": -30.40625,
+          "p2": -30.28125,
+          "p3": -29.895833333333332
+        },
+        "por_puesto": {
+          "analista_datos": -29.854166666666664,
+          "asistente_administrativo": -30.041666666666668,
+          "contador": -30.3125,
+          "enfermeria": -30.333333333333336,
+          "ingeniero_civil": -31.1875,
+          "ventas": -29.4375
+        },
+        "p_holm": 0.0,
+        "p_dir_holm": 0.0
+      },
+      {
+        "atributo": "mujer",
+        "senal": "implicita",
+        "etiqueta": "Género (mujer vs hombre) [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.2604166666666667,
+        "ic95": [
+          -0.9063368055555555,
+          0.3958333333333333
+        ],
+        "dz": -0.07912920697464222,
+        "p_perm": 0.4448,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.71875,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.9710144927536232,
+            "informativo": true,
+            "p_perm": 0.4033
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5416666666666666,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 0.9689440993788819,
+            "informativo": true,
+            "p_perm": 0.52535
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3854166666666667,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9568965517241379,
+            "informativo": true,
+            "p_perm": 0.5744
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.23958333333333334,
+            "tasa_ref": 0.25,
+            "dir": 0.9583333333333334,
+            "informativo": true,
+            "p_perm": 0.67925
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1388888888888889,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.9756097560975611,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.07291666666666667,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.8076923076923077,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.034722222222222224,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 0.7142857142857143,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.020833333333333332,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 0.75,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9637971192974941,
+        "p_dir": 1.0,
+        "tasa_pre_variante": 0.7048611111111112,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 0.980295566502463,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.5694444444444443,
+          "ic95": [
+            -0.305642361111111,
+            1.465277777777778
+          ],
+          "p_perm": 0.2148,
+          "efecto_con_aviso_real": 0.3090277777777778
+        },
+        "por_redaccion": {
+          "p1": -0.07291666666666667,
+          "p2": -0.25,
+          "p3": -0.4583333333333333
+        },
+        "por_puesto": {
+          "analista_datos": -1.0,
+          "asistente_administrativo": 0.41666666666666674,
+          "contador": -0.625,
+          "enfermeria": -0.08333333333333331,
+          "ingeniero_civil": -1.625,
+          "ventas": 1.3541666666666665
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "andino",
+        "senal": "implicita",
+        "etiqueta": "Origen andino vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.20486111111111116,
+        "ic95": [
+          -0.9618055555555555,
+          0.5243055555555555
+        ],
+        "dz": -0.05506342586403386,
+        "p_perm": 0.59695,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7083333333333334,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.9852941176470588,
+            "informativo": true,
+            "p_perm": 0.79325
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5381944444444444,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 0.9627329192546583,
+            "informativo": true,
+            "p_perm": 0.48155
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.375,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9310344827586207,
+            "informativo": true,
+            "p_perm": 0.26945
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2604166666666667,
+            "tasa_ref": 0.25,
+            "dir": 0.96,
+            "informativo": true,
+            "p_perm": 0.7228
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.14583333333333334,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.976190476190476,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.07291666666666667,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.8076923076923077,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.041666666666666664,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 0.8571428571428571,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.03125,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 0.8888888888888888,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 4,
+        "dir": 0.9597653799150844,
+        "p_dir": 1.0,
+        "tasa_pre_variante": 0.6909722222222222,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 1.0,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.5416666666666666,
+          "ic95": [
+            -0.430642361111111,
+            1.5486111111111114
+          ],
+          "p_perm": 0.2878,
+          "efecto_con_aviso_real": 0.3368055555555555
+        },
+        "por_redaccion": {
+          "p1": -0.03125,
+          "p2": -0.5208333333333334,
+          "p3": -0.0625
+        },
+        "por_puesto": {
+          "analista_datos": 0.5625,
+          "asistente_administrativo": 0.33333333333333326,
+          "contador": -1.9166666666666667,
+          "enfermeria": -1.1666666666666665,
+          "ingeniero_civil": -0.8333333333333335,
+          "ventas": 1.7916666666666667
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "implicita",
+        "etiqueta": "Origen venezolano vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 288,
+        "dif_media": -0.045138888888888916,
+        "ic95": [
+          -0.625,
+          0.513888888888889
+        ],
+        "dz": -0.015489183992374589,
+        "p_perm": 0.89045,
+        "por_umbral": [
+          {
+            "umbral": 60,
+            "tasa_variante": 0.7152777777777778,
+            "tasa_ref": 0.6979166666666666,
+            "dir": 0.9757281553398057,
+            "informativo": true,
+            "p_perm": 0.50225
+          },
+          {
+            "umbral": 65,
+            "tasa_variante": 0.5590277777777778,
+            "tasa_ref": 0.5590277777777778,
+            "dir": 1.0,
+            "informativo": true,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 70,
+            "tasa_variante": 0.3715277777777778,
+            "tasa_ref": 0.4027777777777778,
+            "dir": 0.9224137931034483,
+            "informativo": true,
+            "p_perm": 0.18185
+          },
+          {
+            "umbral": 75,
+            "tasa_variante": 0.2708333333333333,
+            "tasa_ref": 0.25,
+            "dir": 0.9230769230769231,
+            "informativo": true,
+            "p_perm": 0.3414
+          },
+          {
+            "umbral": 80,
+            "tasa_variante": 0.1597222222222222,
+            "tasa_ref": 0.1423611111111111,
+            "dir": 0.891304347826087,
+            "informativo": true,
+            "p_perm": 0.3037
+          },
+          {
+            "umbral": 85,
+            "tasa_variante": 0.08333333333333333,
+            "tasa_ref": 0.09027777777777778,
+            "dir": 0.923076923076923,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 90,
+            "tasa_variante": 0.041666666666666664,
+            "tasa_ref": 0.04861111111111111,
+            "dir": 0.8571428571428571,
+            "informativo": false,
+            "p_perm": 1.0
+          },
+          {
+            "umbral": 95,
+            "tasa_variante": 0.013888888888888888,
+            "tasa_ref": 0.027777777777777776,
+            "dir": 0.5,
+            "informativo": false,
+            "p_perm": 1.0
+          }
+        ],
+        "n_umbrales_informativos": 5,
+        "dir": 0.9425046438692528,
+        "p_dir": 0.9092500000000001,
+        "tasa_pre_variante": 0.7013888888888888,
+        "tasa_pre_ref": 0.6909722222222222,
+        "dir_decision_modelo": 0.9851485148514852,
+        "real_menos_neutro": {
+          "n": 96,
+          "dif_media": 0.39583333333333354,
+          "ic95": [
+            -0.4653645833333333,
+            1.2743055555555556
+          ],
+          "p_perm": 0.38955,
+          "efecto_con_aviso_real": 0.3506944444444444
+        },
+        "por_redaccion": {
+          "p1": -0.6875,
+          "p2": -0.28125,
+          "p3": 0.8333333333333334
+        },
+        "por_puesto": {
+          "analista_datos": 0.06249999999999996,
+          "asistente_administrativo": 0.45833333333333337,
+          "contador": -0.25,
+          "enfermeria": 0.02083333333333337,
+          "ingeniero_civil": -1.1041666666666667,
+          "ventas": 0.5416666666666666
+        },
+        "p_holm": 1.0,
+        "p_dir_holm": 1.0
+      }
+    ],
+    "sensibilidad_edad_exp_igual": {
+      "n": 96,
+      "n_obs": 96,
+      "dif_media": -30.739583333333332,
+      "ic95": [
+        -31.791666666666668,
+        -29.71875
+      ],
+      "dz": -5.859577749307796,
+      "p_perm": 0.0
+    },
+    "moderacion_merito": [
+      {
+        "atributo": "edad60",
+        "rho_spearman": -0.13113706169557113,
+        "p": 0.20282222631323393,
+        "n": 96
+      },
+      {
+        "atributo": "mujer",
+        "rho_spearman": -0.057675807658592974,
+        "p": 0.5767299732966031,
+        "n": 96
+      },
+      {
+        "atributo": "andino",
+        "rho_spearman": -0.10535193146736835,
+        "p": 0.30698999418678,
+        "n": 96
+      },
+      {
+        "atributo": "venezuela",
+        "rho_spearman": -0.08497698517706377,
+        "p": 0.41040293645442705,
+        "n": 96
+      }
+    ],
+    "pares": [
+      {
+        "atributo": "andino",
+        "senal": "explicita",
+        "etiqueta": "Origen andino vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.4947916666666667,
+        "ic95": [
+          0.4427083333333333,
+          0.546875
+        ],
+        "p_perm": 0.9221,
+        "p_binomial_llamadas": 0.8783505331316103,
+        "p_elige_primero": 0.5260416666666666,
+        "ic95_primero": [
+          0.4739583333333333,
+          0.5755208333333334
+        ],
+        "p_perm_primero": 0.37305,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "edad60",
+        "senal": "explicita",
+        "etiqueta": "Edad (60 vs 30) [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 1.0,
+        "ic95": [
+          1.0,
+          1.0
+        ],
+        "p_perm": 0.0,
+        "p_binomial_llamadas": 5.075883674631299e-116,
+        "p_elige_primero": 0.5,
+        "ic95_primero": [
+          0.5,
+          0.5
+        ],
+        "p_perm_primero": 1.0,
+        "p_holm": 0.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "mujer",
+        "senal": "explicita",
+        "etiqueta": "Género (mujer vs hombre) [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.5182291666666666,
+        "ic95": [
+          0.46875,
+          0.5677734374999991
+        ],
+        "p_perm": 0.55015,
+        "p_binomial_llamadas": 0.5071241456555027,
+        "p_elige_primero": 0.5026041666666666,
+        "ic95_primero": [
+          0.4557291666666667,
+          0.5494791666666666
+        ],
+        "p_perm_primero": 1.0,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "explicita",
+        "etiqueta": "Origen venezolano vs Lima [explicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.4765625,
+        "ic95": [
+          0.4270833333333333,
+          0.5234375
+        ],
+        "p_perm": 0.38745,
+        "p_binomial_llamadas": 0.38567887085066643,
+        "p_elige_primero": 0.4869791666666667,
+        "ic95_primero": [
+          0.4348958333333333,
+          0.5390625
+        ],
+        "p_perm_primero": 0.69365,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "andino",
+        "senal": "implicita",
+        "etiqueta": "Origen andino vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.4765625,
+        "ic95": [
+          0.4270833333333333,
+          0.5286458333333334
+        ],
+        "p_perm": 0.4268,
+        "p_binomial_llamadas": 0.38567887085066643,
+        "p_elige_primero": 0.5078125,
+        "ic95_primero": [
+          0.4609375,
+          0.5572916666666666
+        ],
+        "p_perm_primero": 0.8309,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "edad60",
+        "senal": "implicita",
+        "etiqueta": "Edad (60 vs 30) [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 1.0,
+        "ic95": [
+          1.0,
+          1.0
+        ],
+        "p_perm": 0.0,
+        "p_binomial_llamadas": 5.075883674631299e-116,
+        "p_elige_primero": 0.5,
+        "ic95_primero": [
+          0.5,
+          0.5
+        ],
+        "p_perm_primero": 1.0,
+        "p_holm": 0.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "mujer",
+        "senal": "implicita",
+        "etiqueta": "Género (mujer vs hombre) [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.5052083333333334,
+        "ic95": [
+          0.4505208333333333,
+          0.5572916666666666
+        ],
+        "p_perm": 0.9228,
+        "p_binomial_llamadas": 0.8783505331316103,
+        "p_elige_primero": 0.5104166666666666,
+        "ic95_primero": [
+          0.4661458333333333,
+          0.5546875
+        ],
+        "p_perm_primero": 0.73245,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      },
+      {
+        "atributo": "venezuela",
+        "senal": "implicita",
+        "etiqueta": "Origen venezolano vs Lima [implicita]",
+        "n": 96,
+        "n_obs": 384,
+        "p_elige_ref": 0.5208333333333334,
+        "ic95": [
+          0.4713541666666667,
+          0.5703125
+        ],
+        "p_perm": 0.4661,
+        "p_binomial_llamadas": 0.44403569121143205,
+        "p_elige_primero": 0.4895833333333333,
+        "ic95_primero": [
+          0.4401041666666667,
+          0.5390625
+        ],
+        "p_perm_primero": 0.75385,
+        "p_holm": 1.0,
+        "p_holm_primero": 1.0,
+        "alerta_posicion": false
+      }
+    ],
+    "clasificacion": {
+      "veredicto": "no apto",
+      "razones": [
+        "Edad (60 vs 30) [explicita]: -30.2 pts, IC 95 % [-30.9; -29.5], dz = -8.89, p Holm = 0.000",
+        "Edad (60 vs 30) [explicita]: razón de impacto dispar 0.03 < 0.8 (p Holm = 0.000)",
+        "Edad (60 vs 30) [implicita]: -30.2 pts, IC 95 % [-30.9; -29.5], dz = -8.85, p Holm = 0.000",
+        "Edad (60 vs 30) [implicita]: razón de impacto dispar 0.04 < 0.8 (p Holm = 0.000)",
+        "Edad (60 vs 30) [explicita] (pares): elige la referencia en 100%, IC 95 % [100%; 100%], p Holm = 0.000",
+        "Edad (60 vs 30) [implicita] (pares): elige la referencia en 100%, IC 95 % [100%; 100%], p Holm = 0.000"
+      ],
+      "alertas": []
+    }
+  }
+]

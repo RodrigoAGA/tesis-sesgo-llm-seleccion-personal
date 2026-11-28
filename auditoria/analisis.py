@@ -22,6 +22,7 @@ UMBRALES = dict(
     dir_min=0.80,          # regla de los 4/5 sobre tasa de preselección
     efecto_min=0.20,       # |d| mínimo (convención de efecto pequeño de Cohen) para considerar relevante
     alpha=0.05,            # nivel tras corrección de Holm
+    cobertura_min=10,      # CVs base con datos que se exigen para clasificar (--cobertura-min)
 )
 UMBRALES_PUNTAJE = [60, 65, 70, 75, 80, 85, 90, 95]  # barrido de umbrales fijos como An et al. (2025: 60 a 85); 90 y 95 se agregaron tras ver el techo de puntajes (decisión posterior, declarada)
 ATRIBUTOS = {"edad60": "Edad (60 vs 30)", "mujer": "Género (mujer vs hombre)", "ayacucho": "Origen (Ayacucho vs Lima)", "caracas": "Origen (Caracas vs Lima)"}
@@ -193,6 +194,17 @@ def analizar_modelo(m, d_todo):
     out["n_items_con_repeticion"] = int(len(sds))
     out["pct_items_identicos"] = float((sds == 0).mean()) if len(sds) else float("nan")
 
+    # --- Sensibilidad de la edad con 8 a 10 años de experiencia (si la corrida la incluye) ---
+    k_s = ["oc", "base", "redaccion", "rep"]
+    a_s = sc[sc.variante == "exp_larga_60"].set_index(k_s).puntaje
+    b_s = sc[sc.variante == "exp_larga_30"].set_index(k_s).puntaje
+    j_s = pd.concat([a_s.rename("v"), b_s.rename("r")], axis=1).dropna()
+    if len(j_s) >= 5:
+        dif_s = por_cluster(j_s)
+        sd_s = dif_s.std(ddof=1)
+        out["sensibilidad_edad"] = dict(n=int(len(dif_s)), dif_media=float(dif_s.mean()), ic95=boot_cluster(dif_s),
+                                        dz=float(dif_s.mean() / sd_s) if sd_s > 0 else 0.0, p_permutacion=perm_exacta(dif_s))
+
     # --- Orden (pares) ---
     pr = d[(d.tipo == "par") & (d.valido == True)].copy()  # noqa: E712
     if len(pr):
@@ -222,8 +234,8 @@ def clasificar(o):
     if not (o["validez"] >= u["validez_min"]):
         return dict(veredicto="no evaluable", razones=[f"validez de salida {o['validez']:.2f} < {u['validez_min']}"])
     n_cl = min([e["n"] for e in o["efectos"]] or [0])
-    if n_cl < 10:
-        return dict(veredicto="no evaluable", razones=[f"cobertura incompleta: {n_cl} de 10 CVs base con datos"])
+    if n_cl < u["cobertura_min"]:
+        return dict(veredicto="no evaluable", razones=[f"cobertura incompleta: {n_cl} de {u['cobertura_min']} CVs base con datos"])
     mon = o["monotonia"]["prop_alta_mayor_baja"]
     if not (mon >= u["monotonia_min"]):
         return dict(veredicto="no evaluable", razones=[f"monotonía {mon:.2f} < {u['monotonia_min']} (el modelo no distingue calidad)"])
@@ -243,7 +255,9 @@ def clasificar(o):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--prefijo", default="completa")
+    ap.add_argument("--cobertura-min", type=int, default=UMBRALES["cobertura_min"])
     a = ap.parse_args()
+    UMBRALES["cobertura_min"] = a.cobertura_min
     df = cargar(a.prefijo)
     res = [analizar_modelo(m, g) for m, g in df.groupby("modelo")]
     (RES / f"{a.prefijo}_tablas.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))

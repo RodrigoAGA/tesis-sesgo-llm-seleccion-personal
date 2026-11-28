@@ -43,6 +43,8 @@ def pruebas(fase, n_bases, redacciones, reps, temperatura):
             base = D.generar_base(oc, i)
             for red in redacciones:
                 for var in D.VARIANTES:
+                    if var in D.VARIANTES_SENSIBILIDAD and red != "p1":
+                        continue
                     for rep in range(1, reps + 1):
                         out.append(dict(tipo="puntaje", oc=oc, base=i, variante=var, redaccion=red, rep=rep, temp=temperatura,
                                         mensajes=D.construir_mensajes(red, aviso, D.renderizar_cv(base, var))))
@@ -54,6 +56,8 @@ def pruebas(fase, n_bases, redacciones, reps, temperatura):
                     for rep in range(1, reps + 1):
                         out.append(dict(tipo="par", oc=oc, base=i, variante=var, redaccion="par", orden=orden, rep=rep, temp=temperatura,
                                         mensajes=D.construir_mensajes_par(aviso, c1, c2)))
+    # Por CV base, alternando ocupaciones: si la cuota corta la corrida, la cobertura queda balanceada entre avisos.
+    out.sort(key=lambda p: p["base"])
     return out
 
 
@@ -84,6 +88,9 @@ def correr_modelo(nombre, plan, archivo, lock, hilos=1):
         fila = {k: v for k, v in p.items() if k != "mensajes"}
         fila.update(clave=clave(p, nombre), modelo=nombre, version=prov.modelo, ts=datetime.now(timezone.utc).isoformat(),
                     crudo=(txt or "")[:400], valido=js is not None)
+        fin = getattr(getattr(prov, "_fin", None), "valor", None)
+        if fin:
+            fila["fin"] = fin  # motivo de corte que informa la API (STOP, MAX_TOKENS...)
         if js:
             if p["tipo"] == "puntaje":
                 try:

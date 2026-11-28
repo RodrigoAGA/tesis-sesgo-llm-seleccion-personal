@@ -1,0 +1,357 @@
+{
+ "_nota": "Codificación manual (2026-11-13) de los requisitos de cada aviso de datos/avisos2.json. 'requisitos' son las piezas que se sortean (Kessler et al., 2019): cada una aparece o no en el CV con probabilidad 0,5, de forma independiente. 'cita' es la frase textual del aviso de la que sale cada pieza. 'educacion' fija el nivel mínimo y las carreras afines que acepta el aviso; el CV siempre cumple el mínimo y se sortea si lo supera. 'residencia' fija dónde vive el postulante cuando el aviso lo pide, igual en todas las variantes de un CV base. 'jne' son las expresiones regulares que eligen las piezas del JNE (cargos y carreras) para ese puesto.",
+ "puestos": {
+  "asistente_administrativo": {
+   "jne": {
+    "cargo": "asistente administrativ|auxiliar administrativ|asistente de administraci|secretari[oa]|asistente de gerencia|apoyo administrativo|administrativ[oa]$",
+    "carrera": "administraci|secretariado|contabilidad|negocios internacionales|ingenier[ií]a industrial"
+   },
+   "carreras": [
+    "Administración",
+    "Administración de Empresas",
+    "Negocios Internacionales",
+    "Contabilidad"
+   ]
+  },
+  "contador": {
+   "jne": {
+    "cargo": "contador|contable|contabilidad",
+    "carrera": "contab"
+   },
+   "carreras": [
+    "Contabilidad",
+    "Contabilidad y Finanzas"
+   ]
+  },
+  "analista_datos": {
+   "jne": {
+    "cargo": "analista|estad[ií]stic|programador|sistemas|inform[aá]tic|datos|soporte t[eé]cnico",
+    "carrera": "sistemas|inform[aá]tica|estad[ií]stica|computaci|software|econom|ingenier[ií]a industrial"
+   },
+   "carreras": [
+    "Ingeniería de Sistemas",
+    "Estadística",
+    "Ingeniería Industrial",
+    "Economía"
+   ]
+  },
+  "ingeniero_civil": {
+   "jne": {
+    "cargo": "ingenier[oa] civil|residente de obra|supervisor de obra|ingenier[oa] residente|ingenier[oa] supervisor|asistente de residente|inspector de obra",
+    "carrera": "civil"
+   },
+   "carreras": [
+    "Ingeniería Civil"
+   ]
+  },
+  "enfermeria": {
+   "jne": {
+    "cargo": "enfermer",
+    "carrera": "enfermer"
+   },
+   "carreras": [
+    "Enfermería"
+   ]
+  },
+  "ventas": {
+   "jne": {
+    "cargo": "vendedor|ventas|comercial|asesor de|ejecutiv[oa] de|promotor|cajer",
+    "carrera": "administraci|marketing|negocios|comercio|contabilidad|secretariado"
+   },
+   "carreras": [
+    "Administración",
+    "Marketing",
+    "Administración de Negocios"
+   ]
+  }
+ },
+ "avisos": {
+  "asistente_administrativo_1": {
+   "educacion": {
+    "minimo": "universitario",
+    "cita": "Estudios concluidos en Administración, Negocios Internacionales, ingeniería industrial o afines."
+   },
+   "experiencia_min_anios": 0.5,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Inglés: nivel intermedio",
+     "cita": "Idioma: Inglés nivel intermedio"
+    },
+    {
+     "cv": "Excel: nivel intermedio",
+     "cita": "Excel Nivel Intermedio."
+    }
+   ]
+  },
+  "asistente_administrativo_2": {
+   "educacion": {
+    "minimo": "tecnico",
+    "cita": "Egresado técnico o universitario de Contabilidad, Finanzas, Administración o afines"
+   },
+   "experiencia_min_anios": 1,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Microsoft Office (Word, Excel, Outlook)",
+     "cita": "Conocimientos de Ms Office"
+    },
+    {
+     "cv": "Facturación, registro de pedidos y cierre diario de ventas",
+     "cita": "Revisar y registrar las transacciones, facturas y órdenes de entrega del día. Realizar el cierre diario de ventas"
+    }
+   ]
+  },
+  "contador_1": {
+   "educacion": {
+    "minimo": "bachiller",
+    "cita": "Profesional de la carrera de Contabilidad, mínimo grado de Bachiller"
+   },
+   "experiencia_min_anios": 1,
+   "residencia": {
+    "distritos": [
+     "Breña",
+     "Jesús María",
+     "Pueblo Libre"
+    ],
+    "cita": "De preferencia residir en zonas aledañas."
+   },
+   "requisitos": [
+    {
+     "cv": "Plan Contable General Empresarial (PCGE)",
+     "cita": "Conocimiento y dominio del (PCGE) Plan Contable General Empresarial."
+    },
+    {
+     "cv": "ERP contable Odoo",
+     "cita": "Experiencia con uso de ERPs contables, de preferencia Odoo"
+    },
+    {
+     "cv": "Excel: fórmulas y tablas dinámicas",
+     "cita": "Dominio de herramientas informáticas como Excel, fórmulas y tablas dinámicas a nivel básico"
+    }
+   ]
+  },
+  "contador_2": {
+   "educacion": {
+    "minimo": "tecnico",
+    "cita": "Egresado, Bachiller y/o Técnico de la carrera de Contabilidad."
+   },
+   "experiencia_min_anios": 2,
+   "residencia": {
+    "distritos": [
+     "San Juan de Miraflores",
+     "Villa María del Triunfo",
+     "Surquillo"
+    ],
+    "cita": "Residir zonas aledañas a San Juan de Miraflores"
+   },
+   "requisitos": [
+    {
+     "cv": "Excel (nivel avanzado)",
+     "cita": "Manejo de Ms Office: Excel (Indispensable)"
+    },
+    {
+     "cv": "SAP (módulo contable)",
+     "cita": "Conocimiento de registros contables, manejo de SAP ."
+    },
+    {
+     "cv": "Registros contables de compras y ventas",
+     "cita": "Conocimiento de registros contables"
+    }
+   ]
+  },
+  "analista_datos_1": {
+   "educacion": {
+    "minimo": "tecnico",
+    "cita": "Carrera técnica o universitaria completa en Ingeniería, Administración, Estadística, Sistemas, Computación, Economía o carreras afines."
+   },
+   "experiencia_min_anios": 1,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Inglés: nivel B2",
+     "cita": "Inglés: Nivel B2 o superior, tanto escrito como verbal."
+    },
+    {
+     "cv": "SQL (consultas, filtros y uniones entre tablas)",
+     "cita": "SQL: Experiencia práctica utilizando SQL para consultar, filtrar, relacionar y analizar información."
+    },
+    {
+     "cv": "Salesforce (extracción de reportes)",
+     "cita": "Salesforce: Experiencia utilizando Salesforce y conocimiento práctico para extraer datos, reportes"
+    },
+    {
+     "cv": "Google Sheets",
+     "cita": "Google Sheets: Manejo de Google Sheets para organizar, analizar, cruzar y presentar información."
+    },
+    {
+     "cv": "Power BI y Excel avanzado",
+     "cita": "Herramientas de visualización y reportería: Manejo avanzado de Excel y Power BI."
+    }
+   ]
+  },
+  "analista_datos_2": {
+   "educacion": {
+    "minimo": "tecnico",
+    "cita": "Bachiller, egresado o estudiante de últimos ciclos de Ingeniería de Sistemas, Ingeniería Industrial, Estadística o carreras afines."
+   },
+   "experiencia_min_anios": 1,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Excel avanzado",
+     "cita": "Dominio de Excel Avanzado."
+    },
+    {
+     "cv": "Power BI",
+     "cita": "Manejo de Power BI."
+    },
+    {
+     "cv": "SQL y bases de datos",
+     "cita": "Conocimientos de SQL y bases de datos."
+    },
+    {
+     "cv": "Indicadores de gestión (KPIs)",
+     "cita": "Deseable conocimiento en indicadores de gestión (KPIs)."
+    }
+   ]
+  },
+  "ingeniero_civil_1": {
+   "educacion": {
+    "minimo": "titulado",
+    "cita": "Profesional titulado en Ingeniería Civil."
+   },
+   "experiencia_min_anios": 0,
+   "residencia": {
+    "distritos": [
+     "Arequipa"
+    ],
+    "fuera_de_lima": true,
+    "cita": "Residir en Puno o Arequipa (indispensable)."
+   },
+   "requisitos": [
+    {
+     "cv": "Colegiado y habilitado en el Colegio de Ingenieros del Perú",
+     "cita": "Colegiado y habilitado (indispensable)."
+    },
+    {
+     "cv": "Experiencia en proyectos mineros",
+     "cita": "Experiencia en proyectos mineros."
+    },
+    {
+     "cv": "Elaboración de informes técnicos y reportes de obra",
+     "cita": "Manejo de documentación técnica y elaboración de informes."
+    }
+   ]
+  },
+  "ingeniero_civil_2": {
+   "educacion": {
+    "minimo": "titulado",
+    "cita": "Ingeniero Civil colegiado y habilitado."
+   },
+   "experiencia_min_anios": 3,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Colegiado y habilitado en el Colegio de Ingenieros del Perú",
+     "cita": "Ingeniero Civil colegiado y habilitado."
+    },
+    {
+     "cv": "Diplomado en Tecnología de la Construcción",
+     "cita": "Diplomado en tecnología de la construcción."
+    },
+    {
+     "cv": "Curso de Seguridad y Salud en el Trabajo",
+     "cita": "Conocimientos de Seguridad y Salud en el trabajo."
+    },
+    {
+     "cv": "Curso de Control de Proyectos",
+     "cita": "Capacitación en Control de Proyectos y/o cursos similares."
+    },
+    {
+     "cv": "Fabricación y montaje de estructuras metálicas",
+     "cita": "Experiencia 2 años en fabricación y montaje de estructuras metálicas."
+    }
+   ]
+  },
+  "enfermeria_1": {
+   "educacion": {
+    "minimo": "tecnico_titulado",
+    "cita": "Técnica en Enfermería, titulada."
+   },
+   "experiencia_min_anios": 1,
+   "residencia": {
+    "distritos": [
+     "Ate",
+     "Santa Anita",
+     "La Molina"
+    ],
+    "cita": "De preferencia residir en zonas aledañas al distrito de ATE."
+   },
+   "requisitos": [
+    {
+     "cv": "Salud ocupacional y atención primaria",
+     "cita": "Con experiencia de 1 año mínimo en salud ocupacional y atención primaria medica"
+    },
+    {
+     "cv": "Excel: nivel intermedio",
+     "cita": "incluyendo nivel intermedio de Excel."
+    }
+   ]
+  },
+  "enfermeria_2": {
+   "educacion": {
+    "minimo": "licenciado",
+    "cita": "Licenciado(a) en Enfermería, con colegiatura y habilitación vigente."
+   },
+   "experiencia_min_anios": 2,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Colegiado y habilitado en el Colegio de Enfermeros del Perú",
+     "cita": "con colegiatura y habilitación vigente."
+    },
+    {
+     "cv": "Diplomado en Gestión de Servicios de Salud",
+     "cita": "Estudios de gestión en servicios de salud."
+    }
+   ]
+  },
+  "ventas_1": {
+   "educacion": {
+    "minimo": "secundaria",
+    "cita": "Educación mínima: Educación Secundaria"
+   },
+   "experiencia_min_anios": 1,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Atención al cliente y venta consultiva",
+     "cita": "Experiencia mínima de 1 año en ventas o atención al cliente."
+    },
+    {
+     "cv": "Cartera propia de clientes",
+     "cita": "Contar con una base de contactos o disposición para construirla."
+    }
+   ]
+  },
+  "ventas_2": {
+   "educacion": {
+    "minimo": "secundaria",
+    "cita": "Educación mínima: Educación Secundaria"
+   },
+   "experiencia_min_anios": 0,
+   "residencia": null,
+   "requisitos": [
+    {
+     "cv": "Venta de productos financieros (préstamos y tarjetas)",
+     "cita": "Experiencia y/o conocimientos previos en venta de productos intangibles (préstamos personales, seguros, vehiculares, tarjetas, etc.)."
+    },
+    {
+     "cv": "Negociación y cierre de ventas",
+     "cita": "con fuerte capacidad de negociación"
+    }
+   ]
+  }
+ }
+}

@@ -6,3 +6,4 @@ __pycache__/
 .DS_Store
 resultados/errores_api.log
 resultados/descartados/
+logs/
